@@ -11,10 +11,10 @@
 | Tool | Route | Status |
 |---|---|---|
 | Race Data Dashboard | [`/dashboard`](#race-data-dashboard) | Implemented with labeled demo fixture |
-| AI Driver Coach | [`/coach`](#ai-driver-coach) | Planned |
-| Automated Race Summariser | [`/report`](#automated-race-summariser) | Planned |
-| Race Outcome Predictor | [`/predictions`](#race-outcome-predictor) | Planned |
-| F1 Knowledge Chatbot | [`/ask`](#f1-knowledge-chatbot) | Planned |
+| AI Driver Coach | [`/coach`](#ai-driver-coach) | Implemented with labeled trace fixture |
+| Automated Race Summariser | [`/report`](#automated-race-summariser) | Implemented with verified-export pending state |
+| Race Outcome Predictor | [`/predictions`](#race-outcome-predictor) | Evaluation interface; metrics `[N]` |
+| F1 Knowledge Chatbot | [`/ask`](#f1-knowledge-chatbot) | Parameterised template guardrails |
 
 ```mermaid
 flowchart LR
@@ -30,7 +30,7 @@ flowchart LR
 
 ## Screenshots
 
-Screenshots and GIFs will be added after public deployment.
+Screenshot and GIF placeholders will be captured after public deployment.
 
 ## Race Data Dashboard
 
@@ -125,6 +125,6 @@ Live URLs will be added after the first public Netlify deployment:
 
 - The dashboard uses a labeled demonstration fixture until race timing export is verified.
 - The predictor is not implemented and no held-out metrics exist yet.
-- The chatbot is a template-based function skeleton in Phase 1.
+- - The coach, report and chatbot currently expose labeled fixture or pending states until a verified export is available.
 - Simulator telemetry and live timing are future extensions only.
 - Netlify and GitHub free tiers can impose build, bandwidth and function limits.
