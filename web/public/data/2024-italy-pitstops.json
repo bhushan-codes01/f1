@@ -1,0 +1,182 @@
+[
+  {
+    "driverId": "hulkenberg",
+    "lap": 5,
+    "stop": 1,
+    "durationSeconds": 38.875
+  },
+  {
+    "driverId": "gasly",
+    "lap": 10,
+    "stop": 1,
+    "durationSeconds": 24.335
+  },
+  {
+    "driverId": "russell",
+    "lap": 11,
+    "stop": 1,
+    "durationSeconds": 32.696
+  },
+  {
+    "driverId": "ricciardo",
+    "lap": 11,
+    "stop": 1,
+    "durationSeconds": 30.317
+  },
+  {
+    "driverId": "alonso",
+    "lap": 12,
+    "stop": 1,
+    "durationSeconds": 24.866
+  },
+  {
+    "driverId": "norris",
+    "lap": 14,
+    "stop": 1,
+    "durationSeconds": 24.169
+  },
+  {
+    "driverId": "kevin_magnussen",
+    "lap": 14,
+    "stop": 1,
+    "durationSeconds": 25.672
+  },
+  {
+    "driverId": "leclerc",
+    "lap": 15,
+    "stop": 1,
+    "durationSeconds": 24.551
+  },
+  {
+    "driverId": "hamilton",
+    "lap": 15,
+    "stop": 1,
+    "durationSeconds": 24.469
+  },
+  {
+    "driverId": "zhou",
+    "lap": 15,
+    "stop": 1,
+    "durationSeconds": 27.138
+  },
+  {
+    "driverId": "piastri",
+    "lap": 16,
+    "stop": 1,
+    "durationSeconds": 23.793
+  },
+  {
+    "driverId": "colapinto",
+    "lap": 16,
+    "stop": 1,
+    "durationSeconds": 25.147
+  },
+  {
+    "driverId": "albon",
+    "lap": 17,
+    "stop": 1,
+    "durationSeconds": 24.801
+  },
+  {
+    "driverId": "sainz",
+    "lap": 19,
+    "stop": 1,
+    "durationSeconds": 24.313
+  },
+  {
+    "driverId": "stroll",
+    "lap": 19,
+    "stop": 1,
+    "durationSeconds": 24.98
+  },
+  {
+    "driverId": "max_verstappen",
+    "lap": 22,
+    "stop": 1,
+    "durationSeconds": 28.198
+  },
+  {
+    "driverId": "perez",
+    "lap": 23,
+    "stop": 1,
+    "durationSeconds": 24.728
+  },
+  {
+    "driverId": "gasly",
+    "lap": 30,
+    "stop": 2,
+    "durationSeconds": 24.203
+  },
+  {
+    "driverId": "ocon",
+    "lap": 31,
+    "stop": 1,
+    "durationSeconds": 24.146
+  },
+  {
+    "driverId": "norris",
+    "lap": 32,
+    "stop": 2,
+    "durationSeconds": 24.87
+  },
+  {
+    "driverId": "hulkenberg",
+    "lap": 32,
+    "stop": 2,
+    "durationSeconds": 36.576
+  },
+  {
+    "driverId": "russell",
+    "lap": 33,
+    "stop": 2,
+    "durationSeconds": 26.297
+  },
+  {
+    "driverId": "bottas",
+    "lap": 33,
+    "stop": 1,
+    "durationSeconds": 24.41
+  },
+  {
+    "driverId": "perez",
+    "lap": 35,
+    "stop": 2,
+    "durationSeconds": 24.03
+  },
+  {
+    "driverId": "alonso",
+    "lap": 35,
+    "stop": 2,
+    "durationSeconds": 24.501
+  },
+  {
+    "driverId": "stroll",
+    "lap": 36,
+    "stop": 2,
+    "durationSeconds": 24.209
+  },
+  {
+    "driverId": "hamilton",
+    "lap": 37,
+    "stop": 2,
+    "durationSeconds": 24.155
+  },
+  {
+    "driverId": "piastri",
+    "lap": 38,
+    "stop": 2,
+    "durationSeconds": 24.67
+  },
+  {
+    "driverId": "max_verstappen",
+    "lap": 41,
+    "stop": 2,
+    "durationSeconds": 24.15
+  },
+  {
+    "driverId": "stroll",
+    "lap": 50,
+    "stop": 3,
+    "durationSeconds": 25.269
+  }
+]

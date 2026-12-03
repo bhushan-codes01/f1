@@ -111,6 +111,15 @@ Connect the GitHub repository to one Netlify site. Do not add secrets to source.
 
 The Ask function size should remain small: static templates, read-only SQLite access and no ML runtime in the function bundle.
 
+### Netlify Chrome deployment
+
+1. Import `bhushan-codes01/f1` in Netlify.
+2. Leave the build command as `npm run build`.
+3. Set publish directory to `web/dist`.
+4. Set Node to `24`.
+5. Deploy the `main` branch.
+6. Verify `/dashboard`, `/coach`, `/report`, `/predictions`, and `/ask` directly after deployment.
+
 ## Live links
 
 Live URLs will be added after the first public Netlify deployment:

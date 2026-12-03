@@ -5,6 +5,13 @@
 
 [build.environment]
   NODE_VERSION = "24"
+  NPM_VERSION = "11"
+
+[context.deploy-preview]
+  command = "npm --prefix web run build"
+
+[context.branch-deploy]
+  command = "npm --prefix web run build"
 
 [[redirects]]
   from = "/api/*"

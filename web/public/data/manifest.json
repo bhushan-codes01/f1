@@ -1,18 +1,12 @@
 {
-  "manifest_version": "0.1",
-  "data_version": "phase-1-fixture",
-  "last_updated_utc": "2026-12-03T10:39:51+05:30",
-  "source": "FastF1; fixture only",
-  "races": [
-    {
-      "race_id": "2024-italy",
-      "year": 2024,
-      "round": 16,
-      "name": "Italian Grand Prix",
-      "session": "Race"
-    }
-  ],
+  "manifestVersion": "1.0",
+  "dataVersion": "2024-italy-jolpi-historical",
+  "lastUpdatedUtc": "2026-12-03T10:55:58+05:30",
+  "source": "Jolpi Ergast-compatible API; historical classification, qualifying, laps and pit stops",
+  "raceId": "2024-italy",
+  "raceCount": 24,
+  "lapRowCount": 1008,
   "warnings": [
-    "The Phase 1 dashboard fixture is not a complete FastF1 export."
+    "Lap, classification and pit-stop coverage from a public historical API; tyre compounds and exact telemetry are unavailable."
   ]
 }

@@ -1,0 +1,8066 @@
+[
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "piastri",
+    "lapTimeMs": 87623,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "leclerc",
+    "lapTimeMs": 88179,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "norris",
+    "lapTimeMs": 88971,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "sainz",
+    "lapTimeMs": 89345,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "hamilton",
+    "lapTimeMs": 89674,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 90354,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "russell",
+    "lapTimeMs": 91512,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "perez",
+    "lapTimeMs": 91698,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "albon",
+    "lapTimeMs": 91965,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "alonso",
+    "lapTimeMs": 92411,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "ricciardo",
+    "lapTimeMs": 93104,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 93931,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "gasly",
+    "lapTimeMs": 94873,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "tsunoda",
+    "lapTimeMs": 95235,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "ocon",
+    "lapTimeMs": 95432,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 95519,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "stroll",
+    "lapTimeMs": 95810,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "colapinto",
+    "lapTimeMs": 95885,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "bottas",
+    "lapTimeMs": 96375,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 1,
+    "driverId": "zhou",
+    "lapTimeMs": 96732,
+    "position": 20
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "piastri",
+    "lapTimeMs": 85116,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "leclerc",
+    "lapTimeMs": 85396,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "norris",
+    "lapTimeMs": 85458,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "sainz",
+    "lapTimeMs": 85731,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "hamilton",
+    "lapTimeMs": 86043,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 86170,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "russell",
+    "lapTimeMs": 86055,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "perez",
+    "lapTimeMs": 86411,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "albon",
+    "lapTimeMs": 87011,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "alonso",
+    "lapTimeMs": 87236,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "ricciardo",
+    "lapTimeMs": 87177,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 87205,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "gasly",
+    "lapTimeMs": 86606,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "ocon",
+    "lapTimeMs": 86837,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "tsunoda",
+    "lapTimeMs": 87538,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 87512,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "colapinto",
+    "lapTimeMs": 87845,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "stroll",
+    "lapTimeMs": 88342,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "bottas",
+    "lapTimeMs": 88377,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 2,
+    "driverId": "zhou",
+    "lapTimeMs": 88721,
+    "position": 20
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "piastri",
+    "lapTimeMs": 85261,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "leclerc",
+    "lapTimeMs": 85179,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "norris",
+    "lapTimeMs": 85110,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "sainz",
+    "lapTimeMs": 85358,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "hamilton",
+    "lapTimeMs": 85630,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 85855,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "russell",
+    "lapTimeMs": 85733,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "perez",
+    "lapTimeMs": 85757,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "albon",
+    "lapTimeMs": 86282,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "alonso",
+    "lapTimeMs": 86410,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "ricciardo",
+    "lapTimeMs": 86588,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 86584,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "gasly",
+    "lapTimeMs": 86646,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "ocon",
+    "lapTimeMs": 86466,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "tsunoda",
+    "lapTimeMs": 86665,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 86434,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "colapinto",
+    "lapTimeMs": 86578,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "stroll",
+    "lapTimeMs": 86734,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "bottas",
+    "lapTimeMs": 86918,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 3,
+    "driverId": "zhou",
+    "lapTimeMs": 86997,
+    "position": 20
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "piastri",
+    "lapTimeMs": 84695,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "leclerc",
+    "lapTimeMs": 84810,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "norris",
+    "lapTimeMs": 85168,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "sainz",
+    "lapTimeMs": 85086,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "hamilton",
+    "lapTimeMs": 85722,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 85633,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "russell",
+    "lapTimeMs": 85762,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "perez",
+    "lapTimeMs": 85805,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "albon",
+    "lapTimeMs": 86527,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "alonso",
+    "lapTimeMs": 86411,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "ricciardo",
+    "lapTimeMs": 86488,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 86372,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "gasly",
+    "lapTimeMs": 86395,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "ocon",
+    "lapTimeMs": 86297,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "tsunoda",
+    "lapTimeMs": 86198,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 86541,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "colapinto",
+    "lapTimeMs": 86250,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "stroll",
+    "lapTimeMs": 86253,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "bottas",
+    "lapTimeMs": 86324,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 4,
+    "driverId": "zhou",
+    "lapTimeMs": 86226,
+    "position": 20
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "piastri",
+    "lapTimeMs": 84660,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "leclerc",
+    "lapTimeMs": 84603,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "norris",
+    "lapTimeMs": 84674,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "sainz",
+    "lapTimeMs": 85006,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "hamilton",
+    "lapTimeMs": 84771,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 85218,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "russell",
+    "lapTimeMs": 85494,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "perez",
+    "lapTimeMs": 85447,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "albon",
+    "lapTimeMs": 86039,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "alonso",
+    "lapTimeMs": 86218,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "ricciardo",
+    "lapTimeMs": 86251,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 86142,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "gasly",
+    "lapTimeMs": 86361,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "ocon",
+    "lapTimeMs": 86568,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "colapinto",
+    "lapTimeMs": 87151,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "stroll",
+    "lapTimeMs": 87234,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "bottas",
+    "lapTimeMs": 88242,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 91729,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "tsunoda",
+    "lapTimeMs": 92241,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 5,
+    "driverId": "zhou",
+    "lapTimeMs": 89256,
+    "position": 20
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "piastri",
+    "lapTimeMs": 84603,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "leclerc",
+    "lapTimeMs": 84663,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "norris",
+    "lapTimeMs": 84768,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "sainz",
+    "lapTimeMs": 84642,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "hamilton",
+    "lapTimeMs": 84919,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 85096,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "russell",
+    "lapTimeMs": 85101,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "perez",
+    "lapTimeMs": 85105,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "albon",
+    "lapTimeMs": 85946,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "alonso",
+    "lapTimeMs": 85911,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85899,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 85902,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "gasly",
+    "lapTimeMs": 86042,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "ocon",
+    "lapTimeMs": 85684,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "colapinto",
+    "lapTimeMs": 86057,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "stroll",
+    "lapTimeMs": 85558,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "bottas",
+    "lapTimeMs": 86499,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "zhou",
+    "lapTimeMs": 85942,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "tsunoda",
+    "lapTimeMs": 88473,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 6,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 120178,
+    "position": 20
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "piastri",
+    "lapTimeMs": 84418,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "leclerc",
+    "lapTimeMs": 84434,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "norris",
+    "lapTimeMs": 84531,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "sainz",
+    "lapTimeMs": 84715,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "hamilton",
+    "lapTimeMs": 85205,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 85042,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "russell",
+    "lapTimeMs": 85046,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "perez",
+    "lapTimeMs": 85434,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "albon",
+    "lapTimeMs": 85990,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "alonso",
+    "lapTimeMs": 85950,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85713,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 85825,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "gasly",
+    "lapTimeMs": 85820,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "ocon",
+    "lapTimeMs": 86006,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "stroll",
+    "lapTimeMs": 86208,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "colapinto",
+    "lapTimeMs": 87204,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "bottas",
+    "lapTimeMs": 86359,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "zhou",
+    "lapTimeMs": 86381,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "tsunoda",
+    "lapTimeMs": 100319,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 7,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85882,
+    "position": 20
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "piastri",
+    "lapTimeMs": 84570,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "leclerc",
+    "lapTimeMs": 84569,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "norris",
+    "lapTimeMs": 84674,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "sainz",
+    "lapTimeMs": 84870,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "hamilton",
+    "lapTimeMs": 84871,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 84918,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "russell",
+    "lapTimeMs": 85216,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "perez",
+    "lapTimeMs": 85186,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "albon",
+    "lapTimeMs": 85963,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "alonso",
+    "lapTimeMs": 85693,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85993,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 85966,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "gasly",
+    "lapTimeMs": 86465,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "ocon",
+    "lapTimeMs": 86053,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "stroll",
+    "lapTimeMs": 85799,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "colapinto",
+    "lapTimeMs": 86385,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "bottas",
+    "lapTimeMs": 86206,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "zhou",
+    "lapTimeMs": 86411,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 8,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85351,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "piastri",
+    "lapTimeMs": 84375,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "leclerc",
+    "lapTimeMs": 84362,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "norris",
+    "lapTimeMs": 84664,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "sainz",
+    "lapTimeMs": 84774,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "hamilton",
+    "lapTimeMs": 85035,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 85050,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "russell",
+    "lapTimeMs": 85115,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "perez",
+    "lapTimeMs": 84977,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "albon",
+    "lapTimeMs": 85666,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "alonso",
+    "lapTimeMs": 85969,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85815,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 85785,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "ocon",
+    "lapTimeMs": 85369,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "gasly",
+    "lapTimeMs": 87148,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "stroll",
+    "lapTimeMs": 86024,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "colapinto",
+    "lapTimeMs": 86222,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "bottas",
+    "lapTimeMs": 86188,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "zhou",
+    "lapTimeMs": 86315,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 9,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85191,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "piastri",
+    "lapTimeMs": 84077,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "leclerc",
+    "lapTimeMs": 84432,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "norris",
+    "lapTimeMs": 84391,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "sainz",
+    "lapTimeMs": 84684,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "hamilton",
+    "lapTimeMs": 84909,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 84964,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "russell",
+    "lapTimeMs": 85468,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "perez",
+    "lapTimeMs": 84841,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "albon",
+    "lapTimeMs": 85711,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "alonso",
+    "lapTimeMs": 85832,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "ricciardo",
+    "lapTimeMs": 86111,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 85799,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "ocon",
+    "lapTimeMs": 86035,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "stroll",
+    "lapTimeMs": 86182,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "colapinto",
+    "lapTimeMs": 86289,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "bottas",
+    "lapTimeMs": 86118,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "gasly",
+    "lapTimeMs": 91535,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "zhou",
+    "lapTimeMs": 86128,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 10,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85194,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "piastri",
+    "lapTimeMs": 84247,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "leclerc",
+    "lapTimeMs": 84846,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "norris",
+    "lapTimeMs": 84448,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "sainz",
+    "lapTimeMs": 85066,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "hamilton",
+    "lapTimeMs": 84938,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 84978,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "perez",
+    "lapTimeMs": 84773,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "russell",
+    "lapTimeMs": 91175,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "albon",
+    "lapTimeMs": 85734,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "alonso",
+    "lapTimeMs": 85758,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 86040,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "ocon",
+    "lapTimeMs": 86349,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "stroll",
+    "lapTimeMs": 85675,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "ricciardo",
+    "lapTimeMs": 91962,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "colapinto",
+    "lapTimeMs": 86607,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "bottas",
+    "lapTimeMs": 86470,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "zhou",
+    "lapTimeMs": 86488,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "gasly",
+    "lapTimeMs": 105677,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 11,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85322,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "piastri",
+    "lapTimeMs": 84748,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "leclerc",
+    "lapTimeMs": 84916,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "norris",
+    "lapTimeMs": 84655,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "sainz",
+    "lapTimeMs": 85276,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "hamilton",
+    "lapTimeMs": 84932,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 84968,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "perez",
+    "lapTimeMs": 84654,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "albon",
+    "lapTimeMs": 85468,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 86145,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "ocon",
+    "lapTimeMs": 85954,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "alonso",
+    "lapTimeMs": 89740,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "stroll",
+    "lapTimeMs": 85947,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "colapinto",
+    "lapTimeMs": 86500,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "bottas",
+    "lapTimeMs": 86207,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "zhou",
+    "lapTimeMs": 86348,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "russell",
+    "lapTimeMs": 113412,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "gasly",
+    "lapTimeMs": 85070,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "ricciardo",
+    "lapTimeMs": 112188,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 12,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85166,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "piastri",
+    "lapTimeMs": 84670,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "leclerc",
+    "lapTimeMs": 85529,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "norris",
+    "lapTimeMs": 85359,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "sainz",
+    "lapTimeMs": 85423,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "hamilton",
+    "lapTimeMs": 85329,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 84957,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "perez",
+    "lapTimeMs": 85041,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "albon",
+    "lapTimeMs": 85533,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 86286,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "ocon",
+    "lapTimeMs": 86059,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "stroll",
+    "lapTimeMs": 86143,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "colapinto",
+    "lapTimeMs": 86410,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "bottas",
+    "lapTimeMs": 86349,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "zhou",
+    "lapTimeMs": 86802,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "alonso",
+    "lapTimeMs": 105594,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "russell",
+    "lapTimeMs": 84546,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "gasly",
+    "lapTimeMs": 84816,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "ricciardo",
+    "lapTimeMs": 86122,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 13,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 84983,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "piastri",
+    "lapTimeMs": 85048,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "leclerc",
+    "lapTimeMs": 85606,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "sainz",
+    "lapTimeMs": 85234,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "norris",
+    "lapTimeMs": 89417,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "hamilton",
+    "lapTimeMs": 85817,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 85287,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "perez",
+    "lapTimeMs": 85229,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "albon",
+    "lapTimeMs": 86140,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "ocon",
+    "lapTimeMs": 86307,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "stroll",
+    "lapTimeMs": 85895,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 89943,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "colapinto",
+    "lapTimeMs": 86930,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "bottas",
+    "lapTimeMs": 86481,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "zhou",
+    "lapTimeMs": 87092,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "russell",
+    "lapTimeMs": 84548,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "alonso",
+    "lapTimeMs": 85832,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "gasly",
+    "lapTimeMs": 85214,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85827,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 14,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85014,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "piastri",
+    "lapTimeMs": 85166,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "sainz",
+    "lapTimeMs": 85183,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "leclerc",
+    "lapTimeMs": 90192,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 85746,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "perez",
+    "lapTimeMs": 85543,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "hamilton",
+    "lapTimeMs": 90365,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "albon",
+    "lapTimeMs": 86463,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "norris",
+    "lapTimeMs": 103840,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "ocon",
+    "lapTimeMs": 86677,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "stroll",
+    "lapTimeMs": 86986,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "colapinto",
+    "lapTimeMs": 86672,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "bottas",
+    "lapTimeMs": 86790,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "zhou",
+    "lapTimeMs": 92048,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "russell",
+    "lapTimeMs": 84560,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "alonso",
+    "lapTimeMs": 84670,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "gasly",
+    "lapTimeMs": 85529,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 107023,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85572,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 15,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85862,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "piastri",
+    "lapTimeMs": 89939,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "sainz",
+    "lapTimeMs": 85341,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 85244,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "perez",
+    "lapTimeMs": 85434,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "albon",
+    "lapTimeMs": 86454,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "norris",
+    "lapTimeMs": 84154,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "leclerc",
+    "lapTimeMs": 104888,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "ocon",
+    "lapTimeMs": 86694,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "stroll",
+    "lapTimeMs": 86593,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "hamilton",
+    "lapTimeMs": 105664,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "bottas",
+    "lapTimeMs": 86569,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "colapinto",
+    "lapTimeMs": 91193,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "russell",
+    "lapTimeMs": 84692,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "alonso",
+    "lapTimeMs": 84614,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "gasly",
+    "lapTimeMs": 85537,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 85644,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85398,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85017,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 16,
+    "driverId": "zhou",
+    "lapTimeMs": 109128,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "sainz",
+    "lapTimeMs": 85407,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 85340,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "perez",
+    "lapTimeMs": 85444,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "piastri",
+    "lapTimeMs": 104250,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "norris",
+    "lapTimeMs": 85585,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "leclerc",
+    "lapTimeMs": 84270,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "albon",
+    "lapTimeMs": 91436,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "ocon",
+    "lapTimeMs": 86002,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "stroll",
+    "lapTimeMs": 86584,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "hamilton",
+    "lapTimeMs": 84843,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "bottas",
+    "lapTimeMs": 86396,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "russell",
+    "lapTimeMs": 84546,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "alonso",
+    "lapTimeMs": 84574,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "gasly",
+    "lapTimeMs": 85165,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84769,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85028,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "colapinto",
+    "lapTimeMs": 106349,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 86119,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 17,
+    "driverId": "zhou",
+    "lapTimeMs": 85092,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "sainz",
+    "lapTimeMs": 85678,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 85469,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "perez",
+    "lapTimeMs": 85448,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "piastri",
+    "lapTimeMs": 84028,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "norris",
+    "lapTimeMs": 83920,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "leclerc",
+    "lapTimeMs": 83875,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "ocon",
+    "lapTimeMs": 86234,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "hamilton",
+    "lapTimeMs": 84831,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "stroll",
+    "lapTimeMs": 87524,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "bottas",
+    "lapTimeMs": 86359,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "russell",
+    "lapTimeMs": 84521,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "alonso",
+    "lapTimeMs": 84882,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "albon",
+    "lapTimeMs": 106033,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "gasly",
+    "lapTimeMs": 86182,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 86533,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85062,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "colapinto",
+    "lapTimeMs": 84485,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85465,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 18,
+    "driverId": "zhou",
+    "lapTimeMs": 85245,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 85537,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "sainz",
+    "lapTimeMs": 90388,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "perez",
+    "lapTimeMs": 85683,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "piastri",
+    "lapTimeMs": 84602,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "norris",
+    "lapTimeMs": 84152,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "leclerc",
+    "lapTimeMs": 84203,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "ocon",
+    "lapTimeMs": 86174,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "hamilton",
+    "lapTimeMs": 84649,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "bottas",
+    "lapTimeMs": 86456,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "stroll",
+    "lapTimeMs": 91321,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "russell",
+    "lapTimeMs": 84706,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "alonso",
+    "lapTimeMs": 85314,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "albon",
+    "lapTimeMs": 85254,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "gasly",
+    "lapTimeMs": 85403,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 85109,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84897,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "colapinto",
+    "lapTimeMs": 84928,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85326,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 19,
+    "driverId": "zhou",
+    "lapTimeMs": 85777,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 85559,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "perez",
+    "lapTimeMs": 86111,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "piastri",
+    "lapTimeMs": 83986,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "norris",
+    "lapTimeMs": 83882,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "leclerc",
+    "lapTimeMs": 83826,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "sainz",
+    "lapTimeMs": 104811,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "hamilton",
+    "lapTimeMs": 84640,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "ocon",
+    "lapTimeMs": 87326,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "bottas",
+    "lapTimeMs": 86803,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "russell",
+    "lapTimeMs": 85504,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "alonso",
+    "lapTimeMs": 85676,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "albon",
+    "lapTimeMs": 85074,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "gasly",
+    "lapTimeMs": 85058,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 85154,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84753,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "colapinto",
+    "lapTimeMs": 85148,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "stroll",
+    "lapTimeMs": 105665,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 86113,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 20,
+    "driverId": "zhou",
+    "lapTimeMs": 85588,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 85381,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "perez",
+    "lapTimeMs": 85864,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "piastri",
+    "lapTimeMs": 83903,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "norris",
+    "lapTimeMs": 83753,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "leclerc",
+    "lapTimeMs": 83880,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "sainz",
+    "lapTimeMs": 84499,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "hamilton",
+    "lapTimeMs": 84915,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "ocon",
+    "lapTimeMs": 86450,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "russell",
+    "lapTimeMs": 84626,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "bottas",
+    "lapTimeMs": 87230,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "alonso",
+    "lapTimeMs": 85297,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "albon",
+    "lapTimeMs": 84860,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "gasly",
+    "lapTimeMs": 84878,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84793,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84991,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "colapinto",
+    "lapTimeMs": 84784,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "stroll",
+    "lapTimeMs": 84721,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85735,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 21,
+    "driverId": "zhou",
+    "lapTimeMs": 85743,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "perez",
+    "lapTimeMs": 85709,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 89668,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "piastri",
+    "lapTimeMs": 83647,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "norris",
+    "lapTimeMs": 83652,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "leclerc",
+    "lapTimeMs": 83768,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "sainz",
+    "lapTimeMs": 84226,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "hamilton",
+    "lapTimeMs": 84613,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "ocon",
+    "lapTimeMs": 86327,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "russell",
+    "lapTimeMs": 84711,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "alonso",
+    "lapTimeMs": 85451,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "bottas",
+    "lapTimeMs": 87404,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "albon",
+    "lapTimeMs": 85053,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "gasly",
+    "lapTimeMs": 85105,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 85071,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85080,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "colapinto",
+    "lapTimeMs": 84852,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "stroll",
+    "lapTimeMs": 84721,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85565,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 22,
+    "driverId": "zhou",
+    "lapTimeMs": 85876,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "piastri",
+    "lapTimeMs": 83660,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "norris",
+    "lapTimeMs": 83581,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "leclerc",
+    "lapTimeMs": 83864,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "perez",
+    "lapTimeMs": 89869,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "sainz",
+    "lapTimeMs": 84557,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "hamilton",
+    "lapTimeMs": 84132,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "ocon",
+    "lapTimeMs": 86201,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 107839,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "russell",
+    "lapTimeMs": 84624,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "alonso",
+    "lapTimeMs": 85017,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "bottas",
+    "lapTimeMs": 86943,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "albon",
+    "lapTimeMs": 85132,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 85057,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "gasly",
+    "lapTimeMs": 86161,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84848,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "colapinto",
+    "lapTimeMs": 84649,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "stroll",
+    "lapTimeMs": 84659,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85632,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 23,
+    "driverId": "zhou",
+    "lapTimeMs": 86061,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "piastri",
+    "lapTimeMs": 83315,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "norris",
+    "lapTimeMs": 83601,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "leclerc",
+    "lapTimeMs": 83640,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "sainz",
+    "lapTimeMs": 83682,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "hamilton",
+    "lapTimeMs": 83818,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83545,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "ocon",
+    "lapTimeMs": 86770,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "perez",
+    "lapTimeMs": 105017,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "russell",
+    "lapTimeMs": 84621,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "alonso",
+    "lapTimeMs": 84588,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "bottas",
+    "lapTimeMs": 86542,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "albon",
+    "lapTimeMs": 85196,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 85131,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "gasly",
+    "lapTimeMs": 85882,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84931,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "colapinto",
+    "lapTimeMs": 84635,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "stroll",
+    "lapTimeMs": 84768,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85608,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 24,
+    "driverId": "zhou",
+    "lapTimeMs": 86041,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "piastri",
+    "lapTimeMs": 83230,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "norris",
+    "lapTimeMs": 83321,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "leclerc",
+    "lapTimeMs": 83590,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "sainz",
+    "lapTimeMs": 83687,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "hamilton",
+    "lapTimeMs": 83804,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83801,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "perez",
+    "lapTimeMs": 84109,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "russell",
+    "lapTimeMs": 85174,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "ocon",
+    "lapTimeMs": 87519,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "alonso",
+    "lapTimeMs": 84504,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "albon",
+    "lapTimeMs": 84707,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "bottas",
+    "lapTimeMs": 86863,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 85504,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "gasly",
+    "lapTimeMs": 85988,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85047,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "colapinto",
+    "lapTimeMs": 84916,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "stroll",
+    "lapTimeMs": 84743,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85716,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 25,
+    "driverId": "zhou",
+    "lapTimeMs": 85583,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "piastri",
+    "lapTimeMs": 83133,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "norris",
+    "lapTimeMs": 83469,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "leclerc",
+    "lapTimeMs": 83321,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "sainz",
+    "lapTimeMs": 83503,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "hamilton",
+    "lapTimeMs": 83673,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83618,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "perez",
+    "lapTimeMs": 83975,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "russell",
+    "lapTimeMs": 83575,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "ocon",
+    "lapTimeMs": 86383,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "alonso",
+    "lapTimeMs": 84937,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "albon",
+    "lapTimeMs": 85065,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 85199,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "bottas",
+    "lapTimeMs": 86885,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "gasly",
+    "lapTimeMs": 85742,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84906,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "colapinto",
+    "lapTimeMs": 84639,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "stroll",
+    "lapTimeMs": 84491,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85506,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 26,
+    "driverId": "zhou",
+    "lapTimeMs": 85549,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "piastri",
+    "lapTimeMs": 83088,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "norris",
+    "lapTimeMs": 83267,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "leclerc",
+    "lapTimeMs": 83534,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "sainz",
+    "lapTimeMs": 83503,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "hamilton",
+    "lapTimeMs": 83495,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83524,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "perez",
+    "lapTimeMs": 83784,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "russell",
+    "lapTimeMs": 83732,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "alonso",
+    "lapTimeMs": 84891,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "ocon",
+    "lapTimeMs": 86725,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "albon",
+    "lapTimeMs": 84949,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84640,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "bottas",
+    "lapTimeMs": 86309,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85595,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "gasly",
+    "lapTimeMs": 87191,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "colapinto",
+    "lapTimeMs": 84497,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "stroll",
+    "lapTimeMs": 84437,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85674,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 27,
+    "driverId": "zhou",
+    "lapTimeMs": 85603,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "piastri",
+    "lapTimeMs": 83168,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "norris",
+    "lapTimeMs": 83067,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "leclerc",
+    "lapTimeMs": 83284,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "sainz",
+    "lapTimeMs": 83751,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "hamilton",
+    "lapTimeMs": 83640,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83509,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "perez",
+    "lapTimeMs": 83598,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "russell",
+    "lapTimeMs": 83383,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "alonso",
+    "lapTimeMs": 84725,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "ocon",
+    "lapTimeMs": 86013,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "albon",
+    "lapTimeMs": 84793,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84415,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "bottas",
+    "lapTimeMs": 85804,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85380,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "gasly",
+    "lapTimeMs": 85823,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "colapinto",
+    "lapTimeMs": 85005,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "stroll",
+    "lapTimeMs": 84618,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85430,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 28,
+    "driverId": "zhou",
+    "lapTimeMs": 85699,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "piastri",
+    "lapTimeMs": 83066,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "norris",
+    "lapTimeMs": 83300,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "leclerc",
+    "lapTimeMs": 83229,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "sainz",
+    "lapTimeMs": 83473,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "hamilton",
+    "lapTimeMs": 83507,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83452,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "perez",
+    "lapTimeMs": 83854,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "russell",
+    "lapTimeMs": 83516,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "alonso",
+    "lapTimeMs": 85011,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "ocon",
+    "lapTimeMs": 86099,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "albon",
+    "lapTimeMs": 84871,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84799,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84835,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "bottas",
+    "lapTimeMs": 86827,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "gasly",
+    "lapTimeMs": 86079,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "colapinto",
+    "lapTimeMs": 85634,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "stroll",
+    "lapTimeMs": 85397,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85570,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 29,
+    "driverId": "zhou",
+    "lapTimeMs": 85515,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "piastri",
+    "lapTimeMs": 82968,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "norris",
+    "lapTimeMs": 83614,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "leclerc",
+    "lapTimeMs": 83359,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "sainz",
+    "lapTimeMs": 83584,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "hamilton",
+    "lapTimeMs": 83445,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83542,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "perez",
+    "lapTimeMs": 83474,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "russell",
+    "lapTimeMs": 83177,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "alonso",
+    "lapTimeMs": 85039,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "ocon",
+    "lapTimeMs": 86025,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "albon",
+    "lapTimeMs": 84754,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84573,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84970,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "bottas",
+    "lapTimeMs": 86022,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "colapinto",
+    "lapTimeMs": 85412,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "stroll",
+    "lapTimeMs": 86377,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "gasly",
+    "lapTimeMs": 91004,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85628,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 30,
+    "driverId": "zhou",
+    "lapTimeMs": 85491,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "piastri",
+    "lapTimeMs": 83221,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "norris",
+    "lapTimeMs": 84940,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "leclerc",
+    "lapTimeMs": 83972,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "sainz",
+    "lapTimeMs": 83330,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "hamilton",
+    "lapTimeMs": 83360,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83424,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "perez",
+    "lapTimeMs": 85086,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "russell",
+    "lapTimeMs": 85331,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "alonso",
+    "lapTimeMs": 85128,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "albon",
+    "lapTimeMs": 85229,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84458,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "ocon",
+    "lapTimeMs": 90757,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84875,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "bottas",
+    "lapTimeMs": 86004,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "colapinto",
+    "lapTimeMs": 85586,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "stroll",
+    "lapTimeMs": 84749,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85142,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "zhou",
+    "lapTimeMs": 85478,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 31,
+    "driverId": "gasly",
+    "lapTimeMs": 105757,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "piastri",
+    "lapTimeMs": 83480,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "leclerc",
+    "lapTimeMs": 83274,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "norris",
+    "lapTimeMs": 87414,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "sainz",
+    "lapTimeMs": 83354,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "hamilton",
+    "lapTimeMs": 83328,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83490,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "perez",
+    "lapTimeMs": 83825,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "russell",
+    "lapTimeMs": 83542,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "alonso",
+    "lapTimeMs": 85099,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "albon",
+    "lapTimeMs": 84412,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84408,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84690,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "colapinto",
+    "lapTimeMs": 85433,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "stroll",
+    "lapTimeMs": 85576,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "bottas",
+    "lapTimeMs": 87859,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "ocon",
+    "lapTimeMs": 104710,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 89903,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "zhou",
+    "lapTimeMs": 85356,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 32,
+    "driverId": "gasly",
+    "lapTimeMs": 84423,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "piastri",
+    "lapTimeMs": 83148,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "leclerc",
+    "lapTimeMs": 83226,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "sainz",
+    "lapTimeMs": 83412,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "hamilton",
+    "lapTimeMs": 83397,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83621,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "norris",
+    "lapTimeMs": 104073,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "perez",
+    "lapTimeMs": 83473,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "russell",
+    "lapTimeMs": 88264,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "alonso",
+    "lapTimeMs": 85289,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84853,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "albon",
+    "lapTimeMs": 86282,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84662,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "colapinto",
+    "lapTimeMs": 84868,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "stroll",
+    "lapTimeMs": 84947,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "bottas",
+    "lapTimeMs": 90924,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "ocon",
+    "lapTimeMs": 84652,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "zhou",
+    "lapTimeMs": 85451,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "gasly",
+    "lapTimeMs": 84252,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 33,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 116554,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "piastri",
+    "lapTimeMs": 83456,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "leclerc",
+    "lapTimeMs": 83430,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "sainz",
+    "lapTimeMs": 83285,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "hamilton",
+    "lapTimeMs": 83531,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83576,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "norris",
+    "lapTimeMs": 82837,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "perez",
+    "lapTimeMs": 83611,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "alonso",
+    "lapTimeMs": 85083,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84702,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "albon",
+    "lapTimeMs": 85570,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84777,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "russell",
+    "lapTimeMs": 104863,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "colapinto",
+    "lapTimeMs": 84921,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "stroll",
+    "lapTimeMs": 84856,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "ocon",
+    "lapTimeMs": 84965,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "zhou",
+    "lapTimeMs": 85487,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "gasly",
+    "lapTimeMs": 84383,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "bottas",
+    "lapTimeMs": 105462,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 34,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 83587,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "piastri",
+    "lapTimeMs": 83409,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "leclerc",
+    "lapTimeMs": 83681,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "sainz",
+    "lapTimeMs": 83334,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "hamilton",
+    "lapTimeMs": 83378,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83589,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "norris",
+    "lapTimeMs": 83137,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "perez",
+    "lapTimeMs": 88255,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84170,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "alonso",
+    "lapTimeMs": 89799,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "albon",
+    "lapTimeMs": 84994,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "russell",
+    "lapTimeMs": 82944,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85588,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "colapinto",
+    "lapTimeMs": 84798,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "stroll",
+    "lapTimeMs": 84863,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "ocon",
+    "lapTimeMs": 85019,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "zhou",
+    "lapTimeMs": 85520,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "gasly",
+    "lapTimeMs": 84822,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "bottas",
+    "lapTimeMs": 85336,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 35,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 83761,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "piastri",
+    "lapTimeMs": 83746,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "leclerc",
+    "lapTimeMs": 83714,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "sainz",
+    "lapTimeMs": 83270,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "hamilton",
+    "lapTimeMs": 83601,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83559,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "norris",
+    "lapTimeMs": 83114,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84276,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "albon",
+    "lapTimeMs": 84748,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "perez",
+    "lapTimeMs": 104074,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "russell",
+    "lapTimeMs": 83333,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85081,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "colapinto",
+    "lapTimeMs": 84840,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "stroll",
+    "lapTimeMs": 89334,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "alonso",
+    "lapTimeMs": 104152,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "ocon",
+    "lapTimeMs": 84942,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "zhou",
+    "lapTimeMs": 86606,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "gasly",
+    "lapTimeMs": 85591,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "bottas",
+    "lapTimeMs": 85114,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 36,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 83772,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "piastri",
+    "lapTimeMs": 83691,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "leclerc",
+    "lapTimeMs": 83550,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "sainz",
+    "lapTimeMs": 83290,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "hamilton",
+    "lapTimeMs": 88349,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83485,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "norris",
+    "lapTimeMs": 83178,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 83950,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "perez",
+    "lapTimeMs": 83291,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "russell",
+    "lapTimeMs": 83158,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "albon",
+    "lapTimeMs": 85882,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85095,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "colapinto",
+    "lapTimeMs": 85345,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "alonso",
+    "lapTimeMs": 83703,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "ocon",
+    "lapTimeMs": 84613,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "zhou",
+    "lapTimeMs": 85205,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "gasly",
+    "lapTimeMs": 84386,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "stroll",
+    "lapTimeMs": 103775,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "bottas",
+    "lapTimeMs": 85213,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 37,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 87809,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "piastri",
+    "lapTimeMs": 88125,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "leclerc",
+    "lapTimeMs": 83624,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "sainz",
+    "lapTimeMs": 83551,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83427,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "norris",
+    "lapTimeMs": 83133,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "hamilton",
+    "lapTimeMs": 102426,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84803,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "russell",
+    "lapTimeMs": 85166,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "perez",
+    "lapTimeMs": 86243,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "albon",
+    "lapTimeMs": 85214,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85288,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "colapinto",
+    "lapTimeMs": 85194,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "alonso",
+    "lapTimeMs": 83847,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "ocon",
+    "lapTimeMs": 84845,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "zhou",
+    "lapTimeMs": 86652,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "stroll",
+    "lapTimeMs": 83617,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "gasly",
+    "lapTimeMs": 85229,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "bottas",
+    "lapTimeMs": 86704,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 38,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 83880,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "leclerc",
+    "lapTimeMs": 83718,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "sainz",
+    "lapTimeMs": 83809,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "piastri",
+    "lapTimeMs": 103438,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83501,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "norris",
+    "lapTimeMs": 83061,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "hamilton",
+    "lapTimeMs": 82968,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84463,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "russell",
+    "lapTimeMs": 83142,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "perez",
+    "lapTimeMs": 83707,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "albon",
+    "lapTimeMs": 84971,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85033,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "colapinto",
+    "lapTimeMs": 85128,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "alonso",
+    "lapTimeMs": 83770,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "ocon",
+    "lapTimeMs": 85267,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "zhou",
+    "lapTimeMs": 85584,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "stroll",
+    "lapTimeMs": 84430,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "gasly",
+    "lapTimeMs": 84591,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "bottas",
+    "lapTimeMs": 85081,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 39,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 84019,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "leclerc",
+    "lapTimeMs": 83690,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "sainz",
+    "lapTimeMs": 83803,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "piastri",
+    "lapTimeMs": 82264,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 84337,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "norris",
+    "lapTimeMs": 84162,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "hamilton",
+    "lapTimeMs": 83012,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84282,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "russell",
+    "lapTimeMs": 82886,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "perez",
+    "lapTimeMs": 83393,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "albon",
+    "lapTimeMs": 84552,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85025,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "colapinto",
+    "lapTimeMs": 85147,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "alonso",
+    "lapTimeMs": 83683,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "ocon",
+    "lapTimeMs": 85211,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "zhou",
+    "lapTimeMs": 85820,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "stroll",
+    "lapTimeMs": 85777,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "gasly",
+    "lapTimeMs": 85104,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "bottas",
+    "lapTimeMs": 85160,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 40,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 83621,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "leclerc",
+    "lapTimeMs": 83611,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "sainz",
+    "lapTimeMs": 83337,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "piastri",
+    "lapTimeMs": 82066,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "norris",
+    "lapTimeMs": 82234,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 88738,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "hamilton",
+    "lapTimeMs": 82927,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84625,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "russell",
+    "lapTimeMs": 84039,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "perez",
+    "lapTimeMs": 83267,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "albon",
+    "lapTimeMs": 84372,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84945,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "colapinto",
+    "lapTimeMs": 84801,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "alonso",
+    "lapTimeMs": 83822,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "ocon",
+    "lapTimeMs": 85060,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "stroll",
+    "lapTimeMs": 83702,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "zhou",
+    "lapTimeMs": 86437,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "gasly",
+    "lapTimeMs": 85772,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "bottas",
+    "lapTimeMs": 86310,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 41,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 83449,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "leclerc",
+    "lapTimeMs": 83670,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "sainz",
+    "lapTimeMs": 83838,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "piastri",
+    "lapTimeMs": 82331,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "norris",
+    "lapTimeMs": 82678,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "hamilton",
+    "lapTimeMs": 82520,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 104090,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "russell",
+    "lapTimeMs": 82799,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84628,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "perez",
+    "lapTimeMs": 83908,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "albon",
+    "lapTimeMs": 84874,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84954,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "colapinto",
+    "lapTimeMs": 84620,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "alonso",
+    "lapTimeMs": 83637,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "ocon",
+    "lapTimeMs": 85119,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "stroll",
+    "lapTimeMs": 83823,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "gasly",
+    "lapTimeMs": 84605,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "zhou",
+    "lapTimeMs": 87640,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "bottas",
+    "lapTimeMs": 86036,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 42,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 83624,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "leclerc",
+    "lapTimeMs": 83867,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "sainz",
+    "lapTimeMs": 83793,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "piastri",
+    "lapTimeMs": 82092,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "norris",
+    "lapTimeMs": 82250,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "hamilton",
+    "lapTimeMs": 82396,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 81745,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "russell",
+    "lapTimeMs": 82939,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84605,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "perez",
+    "lapTimeMs": 84537,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "albon",
+    "lapTimeMs": 84669,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85179,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "alonso",
+    "lapTimeMs": 83681,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "colapinto",
+    "lapTimeMs": 85979,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "ocon",
+    "lapTimeMs": 86111,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "stroll",
+    "lapTimeMs": 83810,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "gasly",
+    "lapTimeMs": 85142,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "zhou",
+    "lapTimeMs": 86916,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "bottas",
+    "lapTimeMs": 84637,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 43,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 83591,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "leclerc",
+    "lapTimeMs": 83430,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "sainz",
+    "lapTimeMs": 83931,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "piastri",
+    "lapTimeMs": 82628,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "norris",
+    "lapTimeMs": 82403,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "hamilton",
+    "lapTimeMs": 82136,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83045,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "russell",
+    "lapTimeMs": 82923,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "perez",
+    "lapTimeMs": 83617,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 85205,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "albon",
+    "lapTimeMs": 84678,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84776,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "alonso",
+    "lapTimeMs": 83529,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "colapinto",
+    "lapTimeMs": 85161,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "ocon",
+    "lapTimeMs": 84669,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "stroll",
+    "lapTimeMs": 83654,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "gasly",
+    "lapTimeMs": 86175,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "zhou",
+    "lapTimeMs": 86918,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "bottas",
+    "lapTimeMs": 84792,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 44,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 83275,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "leclerc",
+    "lapTimeMs": 83731,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "piastri",
+    "lapTimeMs": 83675,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "sainz",
+    "lapTimeMs": 85113,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "norris",
+    "lapTimeMs": 82398,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "hamilton",
+    "lapTimeMs": 82176,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83363,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "russell",
+    "lapTimeMs": 82685,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "perez",
+    "lapTimeMs": 83033,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84272,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "albon",
+    "lapTimeMs": 84569,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85063,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "alonso",
+    "lapTimeMs": 83484,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "colapinto",
+    "lapTimeMs": 84812,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "ocon",
+    "lapTimeMs": 84587,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "stroll",
+    "lapTimeMs": 83427,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "gasly",
+    "lapTimeMs": 85425,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "zhou",
+    "lapTimeMs": 85632,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "bottas",
+    "lapTimeMs": 84588,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 45,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 83807,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "leclerc",
+    "lapTimeMs": 83597,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "piastri",
+    "lapTimeMs": 82537,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "sainz",
+    "lapTimeMs": 84001,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "norris",
+    "lapTimeMs": 82041,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "hamilton",
+    "lapTimeMs": 82307,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 82941,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "russell",
+    "lapTimeMs": 82419,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "perez",
+    "lapTimeMs": 82996,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 84124,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "albon",
+    "lapTimeMs": 84554,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "alonso",
+    "lapTimeMs": 82944,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "ricciardo",
+    "lapTimeMs": 85685,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "colapinto",
+    "lapTimeMs": 84939,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "ocon",
+    "lapTimeMs": 84449,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "stroll",
+    "lapTimeMs": 83906,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "gasly",
+    "lapTimeMs": 84403,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "zhou",
+    "lapTimeMs": 85857,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "bottas",
+    "lapTimeMs": 84358,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 46,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 84107,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "leclerc",
+    "lapTimeMs": 83676,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "piastri",
+    "lapTimeMs": 82253,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "sainz",
+    "lapTimeMs": 84090,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "norris",
+    "lapTimeMs": 83852,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "hamilton",
+    "lapTimeMs": 82471,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 82520,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "russell",
+    "lapTimeMs": 82343,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "perez",
+    "lapTimeMs": 82971,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 83971,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "albon",
+    "lapTimeMs": 84383,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "alonso",
+    "lapTimeMs": 83221,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84775,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "colapinto",
+    "lapTimeMs": 84697,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "ocon",
+    "lapTimeMs": 84506,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "stroll",
+    "lapTimeMs": 84014,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "gasly",
+    "lapTimeMs": 83923,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "bottas",
+    "lapTimeMs": 84089,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "zhou",
+    "lapTimeMs": 87442,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 47,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 86991,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "leclerc",
+    "lapTimeMs": 83518,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "piastri",
+    "lapTimeMs": 82725,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "norris",
+    "lapTimeMs": 81824,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "sainz",
+    "lapTimeMs": 84939,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "hamilton",
+    "lapTimeMs": 82794,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 82570,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "russell",
+    "lapTimeMs": 82165,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "perez",
+    "lapTimeMs": 83315,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 83741,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "albon",
+    "lapTimeMs": 84149,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "alonso",
+    "lapTimeMs": 83245,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84518,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "colapinto",
+    "lapTimeMs": 84538,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "ocon",
+    "lapTimeMs": 84458,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "stroll",
+    "lapTimeMs": 86104,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "gasly",
+    "lapTimeMs": 84036,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "bottas",
+    "lapTimeMs": 85126,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "zhou",
+    "lapTimeMs": 85840,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 48,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 85125,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "leclerc",
+    "lapTimeMs": 83467,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "piastri",
+    "lapTimeMs": 82945,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "norris",
+    "lapTimeMs": 82436,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "sainz",
+    "lapTimeMs": 83921,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "hamilton",
+    "lapTimeMs": 82446,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 82584,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "russell",
+    "lapTimeMs": 82036,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "perez",
+    "lapTimeMs": 83612,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 83708,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "albon",
+    "lapTimeMs": 84262,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "alonso",
+    "lapTimeMs": 83525,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84617,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "colapinto",
+    "lapTimeMs": 84474,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "ocon",
+    "lapTimeMs": 85790,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "stroll",
+    "lapTimeMs": 85064,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "gasly",
+    "lapTimeMs": 83852,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "bottas",
+    "lapTimeMs": 83885,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 83404,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 49,
+    "driverId": "zhou",
+    "lapTimeMs": 86298,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "leclerc",
+    "lapTimeMs": 83461,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "piastri",
+    "lapTimeMs": 82586,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "norris",
+    "lapTimeMs": 83266,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "sainz",
+    "lapTimeMs": 83769,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "hamilton",
+    "lapTimeMs": 82243,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 82585,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "russell",
+    "lapTimeMs": 82156,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "perez",
+    "lapTimeMs": 83390,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 83603,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "albon",
+    "lapTimeMs": 83956,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "alonso",
+    "lapTimeMs": 83511,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84817,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "colapinto",
+    "lapTimeMs": 84300,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "ocon",
+    "lapTimeMs": 85688,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "stroll",
+    "lapTimeMs": 90186,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "gasly",
+    "lapTimeMs": 84077,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "bottas",
+    "lapTimeMs": 84357,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 84017,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 50,
+    "driverId": "zhou",
+    "lapTimeMs": 85539,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "leclerc",
+    "lapTimeMs": 83555,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "piastri",
+    "lapTimeMs": 82424,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "norris",
+    "lapTimeMs": 82269,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "sainz",
+    "lapTimeMs": 83754,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "hamilton",
+    "lapTimeMs": 82737,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 82574,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "russell",
+    "lapTimeMs": 82311,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "perez",
+    "lapTimeMs": 83415,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 83437,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "albon",
+    "lapTimeMs": 83921,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "alonso",
+    "lapTimeMs": 83468,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84639,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "colapinto",
+    "lapTimeMs": 84186,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "ocon",
+    "lapTimeMs": 84590,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "gasly",
+    "lapTimeMs": 83755,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "bottas",
+    "lapTimeMs": 83979,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 84211,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "zhou",
+    "lapTimeMs": 85946,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 51,
+    "driverId": "stroll",
+    "lapTimeMs": 110980,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "leclerc",
+    "lapTimeMs": 83750,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "piastri",
+    "lapTimeMs": 81948,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "norris",
+    "lapTimeMs": 82302,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "sainz",
+    "lapTimeMs": 83722,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "hamilton",
+    "lapTimeMs": 85703,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 82920,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "russell",
+    "lapTimeMs": 82447,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "perez",
+    "lapTimeMs": 84071,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 83691,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "albon",
+    "lapTimeMs": 83955,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "alonso",
+    "lapTimeMs": 83761,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84219,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "colapinto",
+    "lapTimeMs": 84429,
+    "position": 13
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "ocon",
+    "lapTimeMs": 84343,
+    "position": 14
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "gasly",
+    "lapTimeMs": 83973,
+    "position": 15
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "bottas",
+    "lapTimeMs": 83609,
+    "position": 16
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "hulkenberg",
+    "lapTimeMs": 83966,
+    "position": 17
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "zhou",
+    "lapTimeMs": 87280,
+    "position": 18
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 52,
+    "driverId": "stroll",
+    "lapTimeMs": 82232,
+    "position": 19
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 53,
+    "driverId": "leclerc",
+    "lapTimeMs": 83268,
+    "position": 1
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 53,
+    "driverId": "piastri",
+    "lapTimeMs": 81943,
+    "position": 2
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 53,
+    "driverId": "norris",
+    "lapTimeMs": 81432,
+    "position": 3
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 53,
+    "driverId": "sainz",
+    "lapTimeMs": 83219,
+    "position": 4
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 53,
+    "driverId": "hamilton",
+    "lapTimeMs": 81512,
+    "position": 5
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 53,
+    "driverId": "max_verstappen",
+    "lapTimeMs": 83711,
+    "position": 6
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 53,
+    "driverId": "russell",
+    "lapTimeMs": 82700,
+    "position": 7
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 53,
+    "driverId": "perez",
+    "lapTimeMs": 84511,
+    "position": 8
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 53,
+    "driverId": "kevin_magnussen",
+    "lapTimeMs": 83715,
+    "position": 9
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 53,
+    "driverId": "albon",
+    "lapTimeMs": 83918,
+    "position": 10
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 53,
+    "driverId": "alonso",
+    "lapTimeMs": 83686,
+    "position": 11
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 53,
+    "driverId": "ricciardo",
+    "lapTimeMs": 84347,
+    "position": 12
+  },
+  {
+    "raceId": "2024-italy",
+    "session": "Race",
+    "lapNumber": 53,
+    "driverId": "colapinto",
+    "lapTimeMs": 83728,
+    "position": 13
+  }
+]

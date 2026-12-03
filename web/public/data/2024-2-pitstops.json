@@ -1,0 +1,116 @@
+[
+  {
+    "driverId": "max_verstappen",
+    "lap": 7,
+    "stop": 1,
+    "durationSeconds": 20.607
+  },
+  {
+    "driverId": "perez",
+    "lap": 7,
+    "stop": 1,
+    "durationSeconds": 22.196
+  },
+  {
+    "driverId": "leclerc",
+    "lap": 7,
+    "stop": 1,
+    "durationSeconds": 23.419
+  },
+  {
+    "driverId": "piastri",
+    "lap": 7,
+    "stop": 1,
+    "durationSeconds": 21.427
+  },
+  {
+    "driverId": "alonso",
+    "lap": 7,
+    "stop": 1,
+    "durationSeconds": 22.129
+  },
+  {
+    "driverId": "russell",
+    "lap": 7,
+    "stop": 1,
+    "durationSeconds": 21.013
+  },
+  {
+    "driverId": "bearman",
+    "lap": 7,
+    "stop": 1,
+    "durationSeconds": 22.457
+  },
+  {
+    "driverId": "tsunoda",
+    "lap": 7,
+    "stop": 1,
+    "durationSeconds": 21.694
+  },
+  {
+    "driverId": "albon",
+    "lap": 7,
+    "stop": 1,
+    "durationSeconds": 21.723
+  },
+  {
+    "driverId": "kevin_magnussen",
+    "lap": 7,
+    "stop": 1,
+    "durationSeconds": 21.46
+  },
+  {
+    "driverId": "ricciardo",
+    "lap": 7,
+    "stop": 1,
+    "durationSeconds": 63.364
+  },
+  {
+    "driverId": "ocon",
+    "lap": 7,
+    "stop": 1,
+    "durationSeconds": 22.502
+  },
+  {
+    "driverId": "bottas",
+    "lap": 7,
+    "stop": 1,
+    "durationSeconds": 22.795
+  },
+  {
+    "driverId": "sargeant",
+    "lap": 7,
+    "stop": 1,
+    "durationSeconds": 23.645
+  },
+  {
+    "driverId": "hulkenberg",
+    "lap": 33,
+    "stop": 1,
+    "durationSeconds": 21.035
+  },
+  {
+    "driverId": "bottas",
+    "lap": 35,
+    "stop": 2,
+    "durationSeconds": 23.281
+  },
+  {
+    "driverId": "hamilton",
+    "lap": 36,
+    "stop": 1,
+    "durationSeconds": 20.17
+  },
+  {
+    "driverId": "norris",
+    "lap": 37,
+    "stop": 1,
+    "durationSeconds": 22.211
+  },
+  {
+    "driverId": "zhou",
+    "lap": 41,
+    "stop": 1,
+    "durationSeconds": 46.381
+  }
+]

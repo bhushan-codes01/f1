@@ -1,0 +1,13 @@
+{
+  "name": "race-weekend-lab-deploy",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix web run build",
+    "dev": "npm --prefix web run dev",
+    "test": "npm --prefix web run test"
+  },
+  "engines": {
+    "node": ">=24.0.0",
+    "npm": ">=11.0.0"
+  }
+}
