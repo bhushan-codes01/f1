@@ -11,7 +11,8 @@ export function DashboardRoute() {
   const [loadError, setLoadError] = useState("");
 
   useEffect(() => {
-    fetch("/data/2024-italy-laps.json")
+    const raceKey = selection.raceId === "2024-italy" ? "italy" : selection.raceId.replace("2024-", "");
+    fetch(`/data/2024-${raceKey}-laps.json`)
       .then((response) => {
         if (!response.ok) throw new Error(`Lap data returned ${response.status}`);
         return response.json() as Promise<Array<{ lapNumber: number; driverId: string; lapTimeMs: number; position: number }>>;

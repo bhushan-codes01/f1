@@ -24,13 +24,15 @@ export type PaceLap = {
 };
 
 export const races: Race[] = [
-  {
-    id: "2024-italy",
-    name: "Italian Grand Prix",
-    year: 2024,
-    round: 16,
-    circuit: "Autodromo Nazionale Monza"
-  }
+  { id: "2024-1", name: "Bahrain Grand Prix", year: 2024, round: 1, circuit: "Bahrain International Circuit" },
+  { id: "2024-2", name: "Saudi Arabian Grand Prix", year: 2024, round: 2, circuit: "Jeddah Corniche Circuit" },
+  { id: "2024-3", name: "Australian Grand Prix", year: 2024, round: 3, circuit: "Albert Park Circuit" },
+  { id: "2024-4", name: "Japanese Grand Prix", year: 2024, round: 4, circuit: "Suzuka Circuit" },
+  { id: "2024-5", name: "Chinese Grand Prix", year: 2024, round: 5, circuit: "Shanghai International Circuit" },
+  { id: "2024-6", name: "Miami Grand Prix", year: 2024, round: 6, circuit: "Miami International Autodrome" },
+  { id: "2024-7", name: "Emilia Romagna Grand Prix", year: 2024, round: 7, circuit: "Imola Circuit" },
+  { id: "2024-8", name: "Monaco Grand Prix", year: 2024, round: 8, circuit: "Circuit de Monaco" },
+  { id: "2024-italy", name: "Italian Grand Prix", year: 2024, round: 16, circuit: "Autodromo Nazionale Monza" }
 ];
 
 export const drivers: Driver[] = [
