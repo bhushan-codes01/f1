@@ -1,5 +1,5 @@
 [build]
-  command = "npm --prefix web run build"
+  command = "npm run build"
   publish = "web/dist"
   functions = "netlify/functions"
 
@@ -8,10 +8,10 @@
   NPM_VERSION = "11"
 
 [context.deploy-preview]
-  command = "npm --prefix web run build"
+  command = "npm run build"
 
 [context.branch-deploy]
-  command = "npm --prefix web run build"
+  command = "npm run build"
 
 [[redirects]]
   from = "/api/*"

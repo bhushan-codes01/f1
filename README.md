@@ -102,7 +102,7 @@ npm --prefix web run build
 
 The repository includes `netlify.toml` with:
 
-- Build command: `npm --prefix web run build`
+- Build command: `npm run build` (installs from `web/package-lock.json`, then builds)
 - Publish directory: `web/dist`
 - Functions directory: `netlify/functions`
 - Client-side route redirect to `index.html`
