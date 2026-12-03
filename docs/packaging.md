@@ -16,6 +16,14 @@ Replace `[N]` only with measured numbers.
 - GitHub: https://github.com/bhushan-codes01/f1
 - Live demo: `[N]`
 
+## Domain shortlist
+
+- Personal portfolio: `bhushanwanere.dev`
+- Project site: `raceweekendlab.com`
+- Alternatives: `raceweekendlab.dev`, `raceweekendlab.app`
+
+Availability has not been checked. Confirm with a domain registrar before purchasing.
+
 ## Portfolio cards
 
 ### Race Data Dashboard
