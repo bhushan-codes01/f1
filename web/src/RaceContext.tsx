@@ -15,7 +15,7 @@ const RaceContext = createContext<RaceSelection | null>(null);
 
 export function RaceProvider({ children }: { children: ReactNode }) {
   const [params, setParams] = useSearchParams();
-  const raceId = params.get("race") ?? races[0].id;
+  const raceId = params.get("race") ?? "2024-italy";
   const driverA = params.get("driverA") ?? "LEC";
   const driverB = params.get("driverB") ?? "PIA";
 
@@ -29,7 +29,7 @@ export function RaceProvider({ children }: { children: ReactNode }) {
     };
 
     return {
-      raceId: races.some((race) => race.id === raceId) ? raceId : races[0].id,
+      raceId: races.some((race) => race.id === raceId) ? raceId : "2024-italy",
       driverA: drivers.some((driver) => driver.code === driverA) ? driverA : "LEC",
       driverB: drivers.some((driver) => driver.code === driverB) ? driverB : "PIA",
       setRaceId: (value) => update("race", value),
