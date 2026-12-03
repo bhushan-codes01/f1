@@ -2,7 +2,7 @@
 
 | Project | Scoped | Built | Tested | Deployed | README | Resume | Portfolio |
 |---|---|---|---|---|---|---|---|
-| Race Data Dashboard | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Race Data Dashboard | [x] | [x] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | AI Driver Coach | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Automated Race Summariser | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Race Outcome Predictor | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |

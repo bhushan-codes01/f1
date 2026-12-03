@@ -1,0 +1,18 @@
+{
+  "manifest_version": "0.1",
+  "data_version": "phase-1-fixture",
+  "last_updated_utc": "2026-12-03T10:39:51+05:30",
+  "source": "FastF1; fixture only",
+  "races": [
+    {
+      "race_id": "2024-italy",
+      "year": 2024,
+      "round": 16,
+      "name": "Italian Grand Prix",
+      "session": "Race"
+    }
+  ],
+  "warnings": [
+    "The Phase 1 dashboard fixture is not a complete FastF1 export."
+  ]
+}
