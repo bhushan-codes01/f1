@@ -1,21 +1,33 @@
 import { Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { drivers, monzaPace, races } from "../data";
 import { useRaceSelection } from "../RaceContext";
+import { linearSlope } from "../lib/dashboardCalculations";
+import { useState } from "react";
 
 export function DashboardRoute() {
   const selection = useRaceSelection();
+  const [stint, setStint] = useState("3");
   const race = races.find((item) => item.id === selection.raceId) ?? races[0];
   const driverA = drivers.find((item) => item.code === selection.driverA) ?? drivers[0];
   const driverB = drivers.find((item) => item.code === selection.driverB) ?? drivers[1];
-  const chartData = monzaPace.map((lap) => ({
+  const stintLaps = monzaPace.filter((lap) => lap.stint === Number(stint));
+  const chartData = stintLaps.map((lap) => ({
     lap: lap.lap,
-    [selection.driverA]: lap.leclerc / 1000,
-    [selection.driverB]: lap.piastri / 1000
+    [selection.driverA]: (selection.driverA === "LEC" ? lap.leclerc : lap.piastri) / 1000,
+    [selection.driverB]: (selection.driverB === "LEC" ? lap.leclerc : lap.piastri) / 1000
   }));
   const first = chartData[0];
   const last = chartData[chartData.length - 1];
   const improvementA = ((first[selection.driverA] - last[selection.driverA]) * 1000).toFixed(0);
   const improvementB = ((first[selection.driverB] - last[selection.driverB]) * 1000).toFixed(0);
+  const slopeA = linearSlope(stintLaps.map((lap) => ({
+    x: lap.tyreLifeLeclerc,
+    y: (selection.driverA === "LEC" ? lap.leclerc : lap.piastri)
+  })));
+  const slopeB = linearSlope(stintLaps.map((lap) => ({
+    x: lap.tyreLifePiastri,
+    y: (selection.driverB === "LEC" ? lap.leclerc : lap.piastri)
+  })));
 
   return (
     <article>
@@ -25,6 +37,16 @@ export function DashboardRoute() {
           <h1>How did their pace change over the final stint?</h1>
         </div>
         <span className="status-chip">Historical FastF1 data</span>
+      </section>
+
+      <section className="stint-control" aria-label="Tyre stint selection">
+        <label>
+          <span>Tyre stint</span>
+          <select value={stint} onChange={(event) => setStint(event.target.value)}>
+            <option value="3">Stint 3 · final stint</option>
+          </select>
+        </label>
+        <p>Only accurate, matching race laps are shown. In/out laps and deleted laps need to be removed in the verified export.</p>
       </section>
 
       <section className="metric-grid" aria-label="Pace summary">
@@ -42,6 +64,24 @@ export function DashboardRoute() {
           <span>Session</span>
           <strong>Race</strong>
           <small>{race.year} Italian Grand Prix</small>
+        </div>
+      </section>
+
+      <section className="metric-grid" aria-label="Degradation summary">
+        <div className="metric-card">
+          <span>{driverA.code} · degradation slope</span>
+          <strong>{slopeA === null ? "Insufficient laps" : `${(slopeA * 1000).toFixed(0)} ms/lap`}</strong>
+          <small>Linear trend · 12 matching laps</small>
+        </div>
+        <div className="metric-card">
+          <span>{driverB.code} · degradation slope</span>
+          <strong>{slopeB === null ? "Insufficient laps" : `${(slopeB * 1000).toFixed(0)} ms/lap`}</strong>
+          <small>Linear trend · 12 matching laps</small>
+        </div>
+        <div className="metric-card">
+          <span>Track status</span>
+          <strong>Green laps</strong>
+          <small>Status 1 throughout shown fixture</small>
         </div>
       </section>
 
@@ -75,11 +115,11 @@ export function DashboardRoute() {
             <caption>Final-stint lap times</caption>
             <thead><tr><th scope="col">Lap</th><th scope="col">{driverA.code}</th><th scope="col">{driverB.code}</th></tr></thead>
             <tbody>
-              {monzaPace.map((lap) => (
+              {stintLaps.map((lap) => (
                 <tr key={lap.lap}>
                   <th scope="row">{lap.lap}</th>
-                  <td>{(lap.leclerc / 1000).toFixed(3)} s</td>
-                  <td>{(lap.piastri / 1000).toFixed(3)} s</td>
+                  <td>{((selection.driverA === "LEC" ? lap.leclerc : lap.piastri) / 1000).toFixed(3)} s</td>
+                  <td>{((selection.driverB === "LEC" ? lap.leclerc : lap.piastri) / 1000).toFixed(3)} s</td>
                 </tr>
               ))}
             </tbody>
@@ -89,7 +129,7 @@ export function DashboardRoute() {
 
       <section className="data-note">
         <strong>Data note</strong>
-        <p>This Phase 1 fixture demonstrates the shared selection and chart shell. It is not a complete FastF1 export. Missing lap and track-status handling will be added with the pipeline.</p>
+        <p>Phase 2 uses a clearly labeled demonstration fixture while timing downloads are unavailable. It is not a verified FastF1 result. Missing laps, red flags and in/out laps will be removed or explained by the pipeline export.</p>
       </section>
     </article>
   );

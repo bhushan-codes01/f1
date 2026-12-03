@@ -10,7 +10,7 @@
 
 | Tool | Route | Status |
 |---|---|---|
-| Race Data Dashboard | [`/dashboard`](#race-data-dashboard) | Phase 1 shell |
+| Race Data Dashboard | [`/dashboard`](#race-data-dashboard) | Implemented with labeled demo fixture |
 | AI Driver Coach | [`/coach`](#ai-driver-coach) | Planned |
 | Automated Race Summariser | [`/report`](#automated-race-summariser) | Planned |
 | Race Outcome Predictor | [`/predictions`](#race-outcome-predictor) | Planned |
@@ -34,13 +34,14 @@ Screenshots and GIFs will be added after public deployment.
 
 ## Race Data Dashboard
 
-The Phase 1 dashboard opens on the 2024 Italian Grand Prix with Charles Leclerc and Oscar Piastri selected. It demonstrates:
+The dashboard opens on the 2024 Italian Grand Prix with Charles Leclerc and Oscar Piastri selected. It demonstrates:
 
 - Shared race and driver controls
 - URL persistence for shared links
 - Lap-time chart and matching readable table
 - Historical/FastF1 data labeling
-- Missing-data placeholders for the full pipeline
+- Final-stint controls, tyre-age summary, pace trends and matching lap evidence
+- Explicit data-source and missing-data limitations
 
 ## AI Driver Coach
 
@@ -122,7 +123,7 @@ Live URLs will be added after the first public Netlify deployment:
 
 ## Limitations and future work
 
-- The dashboard currently uses a small labeled fixture until the FastF1 pipeline is complete.
+- The dashboard uses a labeled demonstration fixture until race timing export is verified.
 - The predictor is not implemented and no held-out metrics exist yet.
 - The chatbot is a template-based function skeleton in Phase 1.
 - Simulator telemetry and live timing are future extensions only.

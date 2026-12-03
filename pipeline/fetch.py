@@ -37,3 +37,16 @@ def create_session_request(
     if session_name not in {"Race", "Qualifying", "Sprint"}:
         raise ValueError("unsupported session_name")
     return SessionRequest(year, round_number, session_name, cache_dir)
+
+
+def load_race_session(request: SessionRequest):
+    """Load one historical race session and return it."""
+
+    import fastf1
+
+    request.cache_dir.mkdir(parents=True, exist_ok=True)
+    fastf1.Cache.configure(cache_dir=str(request.cache_dir))
+    session_code = {"Race": "R", "Qualifying": "Q", "Sprint": "S"}[request.session_name]
+    session = fastf1.get_session(request.year, request.round_number, session_code)
+    session.load()
+    return session
